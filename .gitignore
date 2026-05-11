@@ -1,0 +1,19 @@
+backend/jobs/
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+frontend/vite.*.log
+
+# Python caches
+**/__pycache__/
+*.py[cod]
+
+# Env files
+.env
+.env.*
+
+# Model checkpoints (large binaries)
+topobrain_core/checkpoint/*.pt
+topobrain_core/checkpoint/*.pth
+topobrain_core/checkpoint/*.ckpt
+topobrain_core/checkpoint/*.safetensors
